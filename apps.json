@@ -22,10 +22,10 @@
 
   "Nintendo Switch 1": [
     {
-      "name": "XXX",
-      "repository": "XXX",
-      "folderName": "XXX",
-      "appIconUrl": "XXX"
+      "name": "Super Mario Odyssey",
+      "repository": "Simon3Sarkis/super-odyssey-pc-recomp",
+      "folderName": "MarioOdyssey",
+      "appIconUrl": "https://recompstore.com/api/thumb.php?f=pc-super-odyssey-pc-recomp-cover-2d274d23.jpg&w=256"
     },
 	{
       "name": "XXX",
@@ -43,10 +43,10 @@
 
   "Nintendo Gamecube & Wii & WiiU": [
     {
-      "name": "XXX",
-      "repository": "XXX",
-      "folderName": "XXX",
-      "appIconUrl": "XXX"
+      "name": "Legend of Zelda - Twilight Princess (Dusklight)",
+      "repository": "TwilitRealm/dusklight",
+      "folderName": "LoZ_TwilightPrincess",
+      "appIconUrl": "https://recompstore.com/api/thumb.php?f=pc-dusklight-cover-c58ce17f.jpg&w=256"
     },
     {
       "name": "XXX",
@@ -148,23 +148,41 @@
 	
   "System X": [
     {
-      "name": "XXX",
-      "repository": "XXX",
-      "folderName": "XXX",
-      "appIconUrl": "XXX"
+      "name": "Marvel Ultimate Alliance 1 & 2",
+      "repository": "saulob/marvel-ultimate-alliance-bundle-reompiled",
+      "folderName": "UltimateAlliance1&2",
+      "appIconUrl": "https://recompstore.com/api/thumb.php?f=pc-marvel-ultimate-alliance-bundle-recompiled-mua1-cover-77d7087e.jpg&w=256"
     },
+    {
+      "name": "Marvel Ultimate Alliance 3",
+      "repository": "KaikoClanworth1/mua3-native",
+      "folderName": "UltimateAlliance3",
+      "appIconUrl": "https://recompstore.com/api/thumb.php?f=pc-mua3-native-cover-a2ec3652.jpg&w=256"
+    },
+    {
+      "name": "Diablo 3 Eternal Collection",
+      "repository": "loremipsum1077/NSD3Recomp",
+      "folderName": "Diablo3",
+      "appIconUrl": "https://recompstore.com/api/thumb.php?f=pc-nsd3recomp-cover-05d2ec7f.jpg&w=256"
+    },
+    {
+      "name": "Astrobot (AstroHybrid)",
+      "repository": "imnothsaringmyname/pcportastrobot",
+      "folderName": "Astrobot",
+      "appIconUrl": "https://recompstore.com/api/thumb.php?f=pc-pcportastrobot-cover-fac27c77.jpg&w=256"
+    },
+
+
+	  
+
+	  
     {
       "name": "XXX",
       "repository": "XXX",
       "folderName": "XXX",
       "appIconUrl": "XXX"
     },
-    {
-      "name": "XXX",
-      "repository": "XXX",
-      "folderName": "XXX",
-      "appIconUrl": "XXX"
-    },
+	  
     {
       "name": "XXX",
       "repository": "XXX",
